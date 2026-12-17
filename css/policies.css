@@ -1,0 +1,98 @@
+/* Shared by the standalone policy pages, after styles.css */
+html { scroll-padding-top: 1.5rem; scroll-behavior: auto; }
+.policy-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px calc(var(--nav-gutter) + var(--edge));
+}
+.policy-bar nav { display: flex; align-items: center; gap: 8px; }
+.policy-bar .brand__logo { width: 72px; height: auto; }
+
+.policy-title {
+  padding: clamp(2.5rem, 6vw, 5rem) var(--gutter);
+  background: var(--dark);
+  color: var(--white);
+  text-align: center;
+}
+.policy-title h1 {
+  margin: 0.75rem auto 1rem;
+  max-width: 24ch;
+  font: 700 clamp(2.125rem, 5.1vw, 4.5rem)/1.08 var(--font-display);
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+.policy-title p { color: var(--mint); line-height: 1.5; }
+.policy-title p:first-child { font-weight: 500; }
+
+.policy-content {
+  width: min(46rem, 100% - 2 * var(--gutter));
+  margin: clamp(2rem, 5vw, 4rem) auto;
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+.policy-content a {
+  color: var(--forest);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+.policy-content a:hover { color: var(--ink); text-decoration-thickness: 2px; }
+a:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--forest);
+  outline-offset: 3px;
+}
+
+.policy-contents {
+  background: var(--mint);
+  border-radius: 8px;
+  padding: 0 1.25rem;
+}
+.policy-contents summary {
+  cursor: pointer;
+  padding-block: 0.875rem;
+  font: 700 1.125rem/1.5 var(--font-display);
+}
+.policy-contents ol {
+  margin: 0;
+  padding: 0 0 1rem 1.75rem;
+  font-size: 1rem;
+}
+.policy-contents a { display: block; padding-block: 0.375rem; }
+
+.policy-content section { margin-top: 2.5rem; }
+.policy-content h2, .policy-content h3 {
+  font-family: var(--font-display);
+  line-height: 1.25;
+  text-wrap: balance;
+}
+.policy-content h2 { font-size: clamp(1.5rem, 3vw, 2rem); }
+.policy-content h3 { font-size: 1.25rem; margin-top: 1.75rem; }
+.policy-content p, .policy-content ul { margin-top: 1rem; }
+.policy-content ul { padding-left: 1.5rem; list-style: disc; }
+.policy-content li::marker { color: var(--forest); }
+.policy-content ul li + li { margin-top: 0.375rem; }
+.policy-content .policy-return { margin-top: 2.5rem; }
+.footer { border-top: 1px solid var(--muted-light); }
+.footer__policies [aria-current] { color: var(--ink); font-weight: 500; }
+
+@media (max-width: 767px) {
+  .policy-bar { padding-block: 12px; }
+  .policy-bar .brand__logo { width: 54px; }
+  .policy-bar .nav__action { height: 44px; padding-inline: 12px; width: auto; }
+  .policy-content { font-size: 1rem; }
+}
+
+@media print {
+  .policy-bar, .policy-contents, .policy-return, .footer { display: none; }
+  .policy-title { padding: 0 0 1rem; background: white; }
+  .policy-title h1, .policy-title p, .policy-content a { color: black; }
+  .policy-title h1 { font-size: 24pt; }
+  .policy-content { width: 100%; margin: 0; font-size: 11pt; line-height: 1.45; }
+  .policy-content section { margin-top: 1.25rem; }
+  .policy-content h2 { font-size: 15pt; }
+  .policy-content h3 { font-size: 12pt; }
+  .policy-content h2, .policy-content h3 { break-after: avoid; }
+  .policy-content li { break-inside: avoid; }
+}
