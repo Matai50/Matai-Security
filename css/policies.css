@@ -74,17 +74,17 @@ a:focus-visible, summary:focus-visible {
 .policy-content li::marker { color: var(--forest); }
 .policy-content ul li + li { margin-top: 0.375rem; }
 
-/* Original full Matai logo at the end of each policy. */
-.policy-end-logo {
+/* Full logo beside the company details, matching the homepage footer layout. */
+.policy-footer-logo {
   display: block;
-  width: fit-content;
-  margin: 2.5rem auto 0;
-  break-inside: avoid;
+  flex: none;
 }
-.policy-end-logo img {
-  width: 112px;
-  height: auto;
+.policy-footer-logo img {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
 }
+
 
 .policy-content .policy-return { margin-top: 2.5rem; }
 .footer { border-top: 1px solid var(--muted-light); }
