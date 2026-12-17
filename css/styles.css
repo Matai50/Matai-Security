@@ -126,13 +126,15 @@ img { display: block; }
   flex: 0 0 410px;
   padding-top: 24px;
 }
-.hero__description { font-size: 18px; line-height: 28px; color: var(--muted-light); }
+.hero__description { font-size: 18px; line-height: 28px; color: var(--muted-light); text-wrap: balance; }
 
 .btn-primary {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 170px;
+  width: 204px;
+  gap: 14px;
+  white-space: nowrap;
   height: 48px;
   padding: 12px 16px;
   border-radius: 8px;
@@ -144,6 +146,17 @@ img { display: block; }
   transition: background .15s ease;
 }
 .btn-primary:hover { background: #4fd84f; }
+.btn-primary::after {
+  content: "";
+  width: 18px;
+  height: 18px;
+  flex: none;
+  background: url("../assets/icons/quote-arrow.svg") center / contain no-repeat;
+}
+.btn-primary:focus-visible {
+  outline: 3px solid var(--mint);
+  outline-offset: 4px;
+}
 
 .hero__photo {
   position: relative;
@@ -355,13 +368,15 @@ img { display: block; }
 /* ---------- Footer ---------- */
 .footer {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   flex-wrap: wrap;
   justify-content: space-between;
   gap: 8px 24px;
   padding: 36px calc(var(--nav-gutter) + var(--edge));
 }
 .footer p { font-size: 14px; line-height: 20px; white-space: nowrap; }
+.footer__company { color: #47534b; }
+.footer__company strong { color: var(--ink); }
 
 .footer__policies {
   display: flex;
@@ -512,7 +527,7 @@ img { display: block; }
     flex: none;
     width: 100%;
   }
-  .btn-primary { order: 3; width: 100%; font-size: 14px; }
+  .btn-primary { order: 3; width: 100%; font-size: 15px; }
 
   /* Why choose us */
   .why { gap: 28px; padding: 56px var(--gutter); }
