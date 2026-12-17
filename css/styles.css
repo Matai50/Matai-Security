@@ -118,6 +118,11 @@ img { display: block; }
 
 .hero__overview { display: flex; align-items: flex-start; gap: 56px; }
 
+@media (min-width: 1025px) {
+  /* Match the logo's 26px inset while keeping the full photo at its original size. */
+  .hero__overview { gap: 30px; padding-right: 26px; }
+}
+
 .hero__content {
   display: flex;
   flex-direction: column;
