@@ -380,7 +380,20 @@ img { display: block; }
   padding: 28px calc(var(--nav-gutter) + var(--edge));
 }
 .footer p { font-size: 14px; line-height: 1.5; white-space: normal; overflow-wrap: anywhere; }
-.footer__company { color: #47534b; }
+.footer__brand {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  min-width: 0;
+}
+.footer__logo {
+  display: block;
+  width: 54px;
+  height: 36px;
+  object-fit: contain;
+  flex: none;
+}
+.footer__company { min-width: 0; color: #47534b; }
 .footer__company strong { color: var(--ink); }
 .footer__address { justify-self: end; color: #47534b; max-width: 340px; }
 
