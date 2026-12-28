@@ -47,6 +47,20 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css?v=8">
   <style>
+    /* About Us */
+    .about__narrative p { text-wrap: pretty; }
+    .about__slogan {
+      display: block;
+      margin: 6px 0 9px;
+      font: 700 1.375rem/1.36 var(--font-display);
+      color: var(--forest);
+      letter-spacing: -.015em;
+      text-wrap: balance;
+    }
+    @media (max-width: 767px) {
+      .about__slogan { font-size: 1.25rem; margin: 5px 0 8px; }
+    }
+
     /* Homepage FAQs */
     .faqs {
       margin: 0 calc(var(--gutter) + var(--edge)) 65px;
@@ -227,9 +241,10 @@
     <section class="about" id="about">
       <div class="about__narrative">
         <h2 class="heading-72">About Us</h2>
-        <p class="body-large">Matai Security Group Ltd is a UK-based security company committed to providing professional, reliable and tailored security solutions to businesses across the UK.</p>
-        <p class="body-default">We specialise in door security, front-desk security, manned guarding and security support services. Our approach is built on professionalism, reliability, excellent customer service and attention to detail.</p>
-        <p class="body-default">Our aim is to build long-term relationships with our clients by understanding their individual needs and delivering dependable security services they can trust.</p>
+        <p class="body-large">Matai Security Group Ltd provides professional security services to businesses, commercial properties, construction sites and venues across London and the UK.</p>
+        <p class="body-default">Our approach is guided by a simple principle — <strong class="about__slogan">Calm Presence. Clear Protection.</strong> We believe that effective security requires a balance of vigilance, professionalism and approachability, creating an environment where people feel safe, welcome and protected.</p>
+        <p class="body-default">From managing access at busy venues to safeguarding commercial premises, our SIA-licensed officers provide security tailored to the individual needs of each client.</p>
+        <p class="body-default">We are committed to building lasting relationships through trust, clear communication, accountability and consistently high standards of service.</p>
       </div>
       <div class="about__visual">
         <img src="assets/images/about-monitoring.jpg" alt="Security officer monitoring CCTV screens in a control room">
