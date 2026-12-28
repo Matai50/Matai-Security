@@ -46,6 +46,70 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css?v=8">
+  <style>
+    /* Homepage FAQs */
+    .faqs {
+      margin: 0 calc(var(--gutter) + var(--edge)) 65px;
+      padding-top: 36px;
+      border-top: 1px solid #d2ded5;
+      display: grid;
+      grid-template-columns: 34% minmax(0, 1fr);
+      column-gap: 5.6%;
+    }
+    .faqs h2 {
+      margin-top: 12px;
+      font: 400 clamp(2.125rem, 3.9vw, 3.125rem)/1.08 var(--font-display);
+      text-transform: uppercase;
+      letter-spacing: -.03em;
+      overflow-wrap: anywhere;
+    }
+    .faqs h2 span { display: block; }
+    .faqs details { border-bottom: 1px solid #d2ded5; }
+    .faqs summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 21px 4px 21px 0;
+      font: 400 1.3125rem/1.4 var(--font-display);
+      letter-spacing: -.012em;
+      list-style: none;
+      cursor: pointer;
+    }
+    .faqs summary::-webkit-details-marker { display: none; }
+    .faqs summary span {
+      display: grid;
+      place-items: center;
+      width: 28px;
+      height: 28px;
+      flex: none;
+      color: var(--forest);
+    }
+    .faqs summary span::before,
+    .faqs summary span::after {
+      content: "";
+      grid-area: 1 / 1;
+      width: 18px;
+      border-top: 2px solid currentColor;
+    }
+    .faqs summary span::after { transform: rotate(90deg); }
+    .faqs details[open] summary span::after { display: none; }
+    .faqs details[open] summary, .faqs summary:hover, .faqs a:hover { color: var(--forest); }
+    .faqs p {
+      padding: 0 32px 20px 0;
+      color: #334839;
+      line-height: 1.65;
+      overflow-wrap: anywhere;
+    }
+    .faqs a { text-decoration: underline; text-underline-offset: 3px; }
+    .faqs :focus-visible { outline: 2px solid var(--forest); outline-offset: 3px; }
+    @media (max-width: 900px) {
+      .faqs { grid-template-columns: minmax(0, 1fr); row-gap: 12px; margin-bottom: 36px; padding-top: 24px; }
+      .faqs h2 { font-size: clamp(1.6875rem, 7.5vw, 2.25rem); }
+      .faqs h2 span { display: inline; }
+      .faqs summary { font-size: 1.14rem; padding: 18px 0; }
+    }
+  </style>
 </head>
 <body id="top">
 
@@ -169,6 +233,33 @@
       </div>
       <div class="about__visual">
         <img src="assets/images/about-monitoring.jpg" alt="Security officer monitoring CCTV screens in a control room">
+      </div>
+    </section>
+
+    <!-- Frequently asked questions -->
+    <section class="faqs" id="faqs" aria-labelledby="faqs-heading">
+      <h2 id="faqs-heading">Frequently <span>asked</span> questions</h2>
+      <div>
+        <details>
+          <summary>Are your security officers SIA licensed?<span aria-hidden="true"></span></summary>
+          <p>Yes. Our officers hold Security Industry Authority (SIA) licences for the roles they carry out. Tell us which service you need so we can discuss the right cover for your site.</p>
+        </details>
+        <details>
+          <summary>What areas do you cover?<span aria-hidden="true"></span></summary>
+          <p>We provide security services in London and across the UK. Tell us your town or postcode so we can check local availability.</p>
+        </details>
+        <details>
+          <summary>Can you provide security at short notice?<span aria-hidden="true"></span></summary>
+          <p>Short-notice cover depends on location and officer availability. For an urgent enquiry, call us on <a href="tel:+447414767719">07414 767719</a> with the area and start time.</p>
+        </details>
+        <details>
+          <summary>Do you offer temporary and long-term security cover?<span aria-hidden="true"></span></summary>
+          <p>You can enquire about a single shift, temporary cover or an ongoing contract. We’ll check availability for your dates and discuss the arrangements with you.</p>
+        </details>
+        <details>
+          <summary>How do I request a quotation?<span aria-hidden="true"></span></summary>
+          <p>Select <a href="request-a-quote.html">Request a Quote</a> on our website and tell us which service you need. You can also email <a href="mailto:info@mataisecurity.co.uk">info@mataisecurity.co.uk</a> or call <a href="tel:+447414767719">07414 767719</a>.</p>
+        </details>
       </div>
     </section>
 
